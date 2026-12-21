@@ -1,6 +1,6 @@
 cask "yaide" do
-  version "0.1.1,2a9982a"
-  sha256 "ea68c0c5513b3c634e0631b2047197ecc46d21a7c30d50c6af6190ed7d1c2d1d"
+  version "0.1.2,a0f4785"
+  sha256 "4b335f05caa2531215c9a3fd1f7d27f656f61e433610b547940bcd6ba41c59db"
 
   url "https://yaide.d9t.dev/download/yaide-#{version.csv.first}-#{version.csv.second}-macos-universal.zip"
   name "yAIde"
