@@ -1,0 +1,33 @@
+cask "yaide" do
+  version "0.1.0,99fb1e7"
+  sha256 "dd3d67d557174efdabb0a7478bbb38f1ca5fd78cfb874f6e492c4988027d0db5"
+
+  url "https://yaide.d9t.dev/download/yaide-#{version.csv.first}-#{version.csv.second}-macos-universal.zip"
+  name "yAIde"
+  desc "Native IDE for directing the AI agents that write the code"
+  homepage "https://yaide.d9t.dev/"
+
+  livecheck do
+    url "https://yaide.d9t.dev/download/latest.json"
+    strategy :json do |json|
+      "#{json["version"]},#{json["build"]}"
+    end
+  end
+
+  depends_on macos: :monterey
+
+  app "yaide-#{version.csv.first}-#{version.csv.second}-macos-universal/yaide.app"
+  binary "yaide-#{version.csv.first}-#{version.csv.second}-macos-universal/yaide-check"
+
+  zap trash: [
+    "~/Library/Application Support/yaide",
+    "~/Library/Caches/dev.yaide.app",
+    "~/Library/Preferences/dev.yaide.app.plist",
+    "~/Library/Saved Application State/dev.yaide.app.savedState",
+  ]
+
+  caveats <<~EOS
+    yAIde runs Claude Code on your own Claude subscription: install the claude CLI and sign in.
+      https://yaide.d9t.dev/
+  EOS
+end
