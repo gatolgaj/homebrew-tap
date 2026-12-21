@@ -12,3 +12,6 @@ macOS 12 or later (Apple Silicon and Intel).
 Made by [Shyam Sundar](https://d9t.dev/about/).
 
 The cask is updated by `scripts/publish-download.sh` in the yAIde repository on every release.
+
+`assets/` holds yAIde's icon and a screenshot, for listings such as
+[awesome-gpui](https://github.com/zed-industries/awesome-gpui).
