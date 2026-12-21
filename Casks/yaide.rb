@@ -28,6 +28,7 @@ cask "yaide" do
 
   caveats <<~EOS
     yAIde runs Claude Code on your own Claude subscription: install the claude CLI and sign in.
-      https://yaide.d9t.dev/
+    To see what's missing, each with how to fix it:
+      yaide-check doctor
   EOS
 end
